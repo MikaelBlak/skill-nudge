@@ -1,0 +1,2 @@
+# Treat these as raw bytes: no line-ending changes on checkout or commit.
+*.pdf binary
