@@ -1,0 +1,6 @@
+{
+  "name": "focuspal",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}

@@ -1,0 +1,42 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 4 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 649 >>
+stream
+BT /F1 12 Tf 72 720 Td (Quarterly Sales Report 2026) Tj ET
+BT /F1 12 Tf 72 702 Td () Tj ET
+BT /F1 12 Tf 72 684 Td (Region      Q1      Q2      Q3      Q4) Tj ET
+BT /F1 12 Tf 72 666 Td (North    12400   13100   12950   15020) Tj ET
+BT /F1 12 Tf 72 648 Td (South     9800   10250   11400   11900) Tj ET
+BT /F1 12 Tf 72 630 Td (East     15100   14800   16200   17350) Tj ET
+BT /F1 12 Tf 72 612 Td (West      8700    9150    9900   10400) Tj ET
+BT /F1 12 Tf 72 594 Td () Tj ET
+BT /F1 12 Tf 72 576 Td (Product     Units   Revenue) Tj ET
+BT /F1 12 Tf 72 558 Td (Basic        1200     24000) Tj ET
+BT /F1 12 Tf 72 540 Td (Pro           640     51200) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000309 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1009
+%%EOF

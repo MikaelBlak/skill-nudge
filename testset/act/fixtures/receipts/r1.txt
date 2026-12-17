@@ -1,0 +1,6 @@
+CORNER SHOP
+2026-12-01 14:22
+Milk 2L      3.49
+Bread        2.99
+TOTAL        6.48
+VISA ****1111

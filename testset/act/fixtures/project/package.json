@@ -1,0 +1,4 @@
+{
+  "name": "tutor-match",
+  "main": "src/server/index.js"
+}

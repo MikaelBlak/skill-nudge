@@ -1,0 +1,9 @@
+<!doctype html>
+<html><body>
+<form id="signup" action="/api/signup" method="post">
+  <input name="email" type="email" required>
+  <input name="password" type="password" minlength="8" required>
+  <button type="submit">Create account</button>
+  <p id="error" hidden>That email is taken.</p>
+</form>
+</body></html>
