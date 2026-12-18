@@ -24,10 +24,11 @@ A slice is a group of cases scored on its own.
 
 | Slice | Rule | Status |
 |---|---|---|
-| **Headline** | `source: me` only | Empty. The user needs to add 10-20 typed prompts |
+| **Headline** | `source: me` only | Not in the public repo: kept in `testset/private/`. Needs 10-20 typed prompts |
 | **AI slice** | `source: ai` | 30 cases, written by Claude (8 direct, 18 paraphrase, 4 none) |
 | **Web slice** | `source: web` | Empty. Stress test for prompt-site style ("Act as…", padding words, markdown, `{{slots}}`) |
 
+- **Your own typed prompts stay private.** Keep them in `testset/private/` (git-ignored, never pushed) and score them with `skill-nudge eval testset/private/<file>.jsonl`.
 - **Only the headline slice is the real score.** Report every other slice separately, labelled.
 - **Target size:** about 10 per source × length group (about 60 total), grown later.
 - **Provenance, not detection:** record who wrote each prompt. Never try to guess whether a prompt is AI-written. It isn't reliable and isn't needed.

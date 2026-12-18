@@ -2,7 +2,8 @@
 name = "skill-nudge"
 version = "0.1.0"
 edition = "2024"
-description = "Claude Code hook that suggests which of your installed skills fit a prompt"
+description = "Claude Code hook that reminds Claude to check your installed skills before it starts work"
+repository = "https://github.com/MikaelBlak/skill-nudge"
 license = "MIT"
 readme = "README.md"
 

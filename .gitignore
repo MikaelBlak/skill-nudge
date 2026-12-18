@@ -1,2 +1,4 @@
 /target
 *.pdb
+# Your own typed prompts: kept local, never published.
+/testset/private/
