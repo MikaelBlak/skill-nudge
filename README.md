@@ -48,7 +48,15 @@ Full method, every table and every case: [docs/findings.md](docs/findings.md).
 
 ## Install
 
-You need **Rust** (the `cargo` command), from https://rustup.rs.
+**Windows, no Rust needed:** download `skill-nudge.exe` from the [latest release](https://github.com/MikaelBlak/skill-nudge/releases/latest), put it in `%USERPROFILE%\.claude\bin\`, then jump to step 3.
+
+Check the download against the SHA-256 listed in the release notes:
+
+```powershell
+Get-FileHash "$env:USERPROFILE\.claude\bin\skill-nudge.exe" -Algorithm SHA256
+```
+
+**From source** (any OS). You need **Rust** (the `cargo` command), from https://rustup.rs.
 
 **1. Build**
 
@@ -125,7 +133,7 @@ Run the tests with `cargo test`.
 - Real-user prompts as the main test set
 - A matcher precise enough that naming skills beats the plain reminder
 - Repeat runs to measure noise
-- Prebuilt release binaries (so users don't need Rust)
+- Prebuilt binaries for macOS and Linux (Windows is in the releases)
 
 ## License
 
